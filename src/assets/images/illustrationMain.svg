@@ -1,11 +1,11 @@
-<svg width="1280" height="636" viewBox="0 0 1280 636" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<rect y="1" width="1280" height="635" fill="url(#pattern0_30_136)"/>
-<rect width="1280" height="636" fill="url(#paint0_linear_30_136)"/>
+<svg width="1280" height="635" viewBox="0 0 1280 635" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="1280" height="635" fill="url(#pattern0_30_136)"/>
+<rect width="1280" height="635" fill="url(#paint0_linear_30_136)"/>
 <defs>
 <pattern id="pattern0_30_136" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image0_30_136" transform="matrix(0.000844216 0 0 0.00170173 -0.000198228 -0.0629921)"/>
 </pattern>
-<linearGradient id="paint0_linear_30_136" x1="640" y1="-61.7698" x2="640" y2="636" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint0_linear_30_136" x1="640" y1="-61.6727" x2="640" y2="635" gradientUnits="userSpaceOnUse">
 <stop stop-opacity="0"/>
 <stop offset="0.774038" stop-opacity="0.92"/>
 </linearGradient>
