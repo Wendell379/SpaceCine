@@ -81,3 +81,71 @@ font-size: 17px;
 .btnSecondary{
     border: 1px solid var(--color-white);
 }
+
+/* Section Showing Movies */
+
+.showing-content, .showing-content-movies{
+    width: 1072px;
+}
+
+.section-showing{
+display: flex;
+flex-direction: column;
+gap: 10px;
+align-items: center;
+padding: 60px 0;
+background-color: var(--color-dark);
+}
+
+.showing-content span{
+color: var(--color-purple300);
+font-family: var(--font-title);
+font-size: 18px;
+}
+
+.showing-content h2{
+    font-family: var(--font-title);
+    font-size: 35px;
+    color: var(--color-white);
+    font-weight: 400;
+    line-height: 25px;
+}
+
+.showing-content-movies{
+    display: flex;
+    gap: 18px
+}
+
+.card-movies h3{
+    font-family: var(--font-title);
+    color: var(--color-white);
+    font-size:18px ;
+    font-weight: 400;
+    line-height: 12px;
+}
+
+.movies-details {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ">": filho direto */
+.movies-details > span{
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+     font-size: 12px;
+     font-weight: 400;
+}
+
+.movies-avaliation{
+display: flex;
+align-items: center;
+gap: 2px;
+}
+
+.movies-avaliation span{
+font-size: 12px;
+color: var(--color-yellow);
+font-family: var(--font-title);
+font-weight: 400;
+}
