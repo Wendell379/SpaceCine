@@ -1,22 +1,22 @@
 @import url("./global.css");
 
 /* Header */
-header{
+header {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color:var(--color-purple900);
+    background-color: var(--color-purple900);
     padding: 15px 0;
 }
 
-.menu{
+.menu {
     display: flex;
     gap: 25px;
     padding: 42px, 428px;
     list-style: none;
 }
 
-.menu li a{
+.menu li a {
     color: var(--color-white);
     text-decoration: none;
     text-transform: uppercase;
@@ -24,86 +24,88 @@ header{
     font-size: 20px;
 }
 
-.btnLogin{
-    color:var(--color-white);
+.btnLogin {
+    color: var(--color-white);
     background-color: var(--color-purple500);
     text-decoration: none;
-    text-transform: uppercase ;
-    font-family: var(--font-title) ;
+    text-transform: uppercase;
+    font-family: var(--font-title);
     font-size: 20px;
     padding: 5px 30px;
     border-radius: 5px;
 }
 
-main{
+main {
     display: flex;
     flex-direction: column;
     gap: 15px;
     justify-content: flex-end;
-    padding-bottom:100px;
-    padding-left:100px ;
+    padding-bottom: 100px;
+    padding-left: 100px;
     height: 80vh;
     background-image: url("../assets/images/illustrationMain.svg");
     background-repeat: no-repeat;
     background-size: cover;
 }
 
-h1{
+h1 {
     color: var(--color-white);
-    font-size: 80px ;
+    font-size: 80px;
     text-transform: uppercase;
     font-family: var(--font-title);
     width: 303px;
     line-height: 68px;
 }
 
-main p{
+main p {
     color: var(--color-white);
     font-family: var(--font-body);
     font-size: 18px;
     width: 447px;
 }
 
-.btnPrimary, .btnSecondary{
-color: var(--color-white);
-text-decoration: none;
-font-family: var(--font-title);
-text-transform: uppercase;
-padding: 5px 30px;
-border-radius: 5px;
-font-size: 17px;
+.btnPrimary,
+.btnSecondary {
+    color: var(--color-white);
+    text-decoration: none;
+    font-family: var(--font-title);
+    text-transform: uppercase;
+    padding: 5px 30px;
+    border-radius: 5px;
+    font-size: 17px;
 }
 
-.btnPrimary{
+.btnPrimary {
     background-color: var(--color-purple500);
 }
 
-.btnSecondary{
+.btnSecondary {
     border: 1px solid var(--color-white);
 }
 
 /* Section Showing Movies */
 
-.showing-content, .showing-content-movies{
+.showing-content,
+.showing-content-movies {
     width: 1072px;
 }
 
-.section-showing{
-display: flex;
-flex-direction: column;
-gap: 10px;
-align-items: center;
-padding: 60px 0;
-background-color: var(--color-dark);
+.section-showing {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    padding: 60px 0;
+    background-color: var(--color-dark);
 }
 
-.showing-content span{
-color: var(--color-purple300);
-font-family: var(--font-title);
-font-size: 18px;
+.showing-content span {
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
 }
 
-.showing-content h2{
+.showing-content h2 {
     font-family: var(--font-title);
     font-size: 35px;
     color: var(--color-white);
@@ -111,15 +113,15 @@ font-size: 18px;
     line-height: 25px;
 }
 
-.showing-content-movies{
+.showing-content-movies {
     display: flex;
     gap: 18px
 }
 
-.card-movies h3{
+.card-movies h3 {
     font-family: var(--font-title);
     color: var(--color-white);
-    font-size:18px ;
+    font-size: 18px;
     font-weight: 400;
     line-height: 12px;
 }
@@ -130,22 +132,79 @@ font-size: 18px;
 }
 
 /* ">": filho direto */
-.movies-details > span{
+.movies-details>span {
     color: var(--color-purple300);
     font-family: var(--font-title);
-     font-size: 12px;
-     font-weight: 400;
+    font-size: 12px;
+    font-weight: 400;
 }
 
-.movies-avaliation{
-display: flex;
-align-items: center;
-gap: 2px;
+.movies-avaliation {
+    display: flex;
+    align-items: center;
+    gap: 2px;
 }
 
-.movies-avaliation span{
-font-size: 12px;
-color: var(--color-yellow);
-font-family: var(--font-title);
-font-weight: 400;
+.movies-avaliation span {
+    font-size: 12px;
+    color: var(--color-yellow);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-differentials {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 80px 0;
+    align-items: center;
+    background-color: var(--color-dark);
+}
+
+.Differentials-content>span {
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+.Differentials-content h2 {
+    color: var(--color-white);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.Differentials-content h2 span {
+    color: var(--color-purple300);
+}
+
+.differentials-container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.differentials-card {
+    background-color: var(--color-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 5px;
+}
+
+.differentials-card h3 {
+    color: var(--color-purple400);
+    font-size: 25px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-card p {
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    width: 234px;
 }

@@ -1,5 +1,5 @@
 /* Remove */
-*{
+* {
     margin: 0;
     padding: 0;
     border: none;
@@ -8,21 +8,21 @@
 }
 
 /* Variaveis */
-:root{
+:root {
     --color-purple900: #10002B;
     --color-purple800: #240046;
-    --color-purple700:#3C096C;
-    --color-purple600:#5A189A;
-    --color-purple500:#7B2CBF;
-    --color-purple400:#9D4EDD;
-    --color-purple300:#C77DFF;
-    --color-white:#ffffff;
-    --color-yellow:#FFBA43;
-    --color-dark:#171616;
+    --color-purple700: #3C096C;
+    --color-purple600: #5A189A;
+    --color-purple500: #7B2CBF;
+    --color-purple400: #9D4EDD;
+    --color-purple300: #C77DFF;
+    --color-white: #ffffff;
+    --color-yellow: #FFBA43;
+    --color-dark: #171616;
     --font-title: "Bebas Neue", sans-serif;
     --font-body: "Inter", sans-serif;
 }
 
-.text-highlight{
+.text-highlight {
     color: var(--color-purple400);
 }
