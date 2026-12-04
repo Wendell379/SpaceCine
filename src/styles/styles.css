@@ -158,7 +158,7 @@ main p {
     gap: 40px;
     padding: 80px 0;
     align-items: center;
-    background-color: var(--color-dark);
+    background-color: var(--color-black);
 }
 
 .Differentials-content>span {
@@ -207,4 +207,66 @@ main p {
     font-family: var(--font-body);
     font-size: 16px;
     width: 234px;
+}
+
+.section-avaliation{
+    background-color: var(--color-dark);
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.avaliation-content > span{
+    color: var(--color-purple300);
+    font-size: 18px;
+    font-family: var(--font-title);
+}
+
+.avaliation-content h2{
+    color: var(--color-white);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.avaliation-content h2 span{
+    color: var(--color-purple300);
+}
+
+.avaliation-container{
+    display: flex;
+    gap: 25px;
+}
+
+.avaliation-card{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-black);
+    gap: 15px;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.avaliation-user{
+    display: flex;
+    gap: 5px;
+}
+
+.avaliation-user h3{
+    color: var(--color-white);
+    font-size: 24px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.avaliation-user h3 span{
+    color: var(--color-purple300);
+}
+
+.avaliation-card p{
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    width: 322px;
 }
